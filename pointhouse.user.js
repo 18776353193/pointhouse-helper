@@ -1,18 +1,18 @@
 // ==UserScript==
 // @name         池馆助手
 // @name:en      Pointhouse Helper
-// @namespace    https://github.com/OWNER/pointhouse-helper
+// @namespace    https://github.com/18776353193/pointhouse-helper
 // @version      0.8.0
 // @description  池馆自动作答：读题 → 填答案 → 按题量停留 → 页面提交 → 校验
-// @author       OWNER
+// @author       18776353193
 // @match        https://www.pointhouse.cn/*
 // @match        https://pointhouse.cn/*
 // @grant        none
 // @run-at       document-idle
-// @homepageURL  https://github.com/OWNER/pointhouse-helper
-// @supportURL   https://github.com/OWNER/pointhouse-helper/issues
-// @updateURL    https://raw.githubusercontent.com/OWNER/pointhouse-helper/main/pointhouse.user.js
-// @downloadURL  https://raw.githubusercontent.com/OWNER/pointhouse-helper/main/pointhouse.user.js
+// @homepageURL  https://github.com/18776353193/pointhouse-helper
+// @supportURL   https://github.com/18776353193/pointhouse-helper/issues
+// @updateURL    https://raw.githubusercontent.com/18776353193/pointhouse-helper/main/pointhouse.user.js
+// @downloadURL  https://raw.githubusercontent.com/18776353193/pointhouse-helper/main/pointhouse.user.js
 // @license      MIT
 // ==/UserScript==
 
