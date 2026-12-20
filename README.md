@@ -22,11 +22,11 @@
 1. 浏览器安装 [Tampermonkey](https://www.tampermonkey.net/)（Violentmonkey / ScriptCat 同样可用）。
 2. 打开本仓库的 `pointhouse.user.js` 的 raw 地址，Tampermonkey 会弹出安装页：
    ```
-   https://raw.githubusercontent.com/OWNER/pointhouse-helper/main/pointhouse.user.js
+   https://raw.githubusercontent.com/18776353193/pointhouse-helper/main/pointhouse.user.js
    ```
 3. 登录 https://www.pointhouse.cn/ ，右下角出现「池馆助手」面板即安装成功。
 
-> 发布到 GitHub 后，请把脚本头里的 `OWNER` 替换成你的 GitHub 用户名，`@updateURL` / `@downloadURL` 才能自动更新。
+> 发布到 GitHub 后，请把脚本头里的 `18776353193` 替换成你的 GitHub 用户名，`@updateURL` / `@downloadURL` 才能自动更新。
 > 也可以直接下载 `pointhouse.user.js` 拖进 Tampermonkey 的「管理面板」。
 
 ## 使用
