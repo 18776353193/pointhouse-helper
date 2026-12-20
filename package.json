@@ -1,0 +1,18 @@
+{
+  "name": "pointhouse-helper",
+  "version": "0.8.0",
+  "private": true,
+  "description": "池馆（pointhouse.cn）课程任务自动作答用户脚本",
+  "keywords": [
+    "userscript",
+    "tampermonkey",
+    "pointhouse"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "node --check pointhouse.user.js",
+    "bump": "node scripts/bump-version.mjs",
+    "owner": "node scripts/set-owner.mjs"
+  }
+}
